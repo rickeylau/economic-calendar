@@ -14,7 +14,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20261231T133000Z
 DTEND:20261231T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2026-12-31@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -34,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270104T150000Z
 DTEND:20270104T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-01-04@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270106T150000Z
 DTEND:20270106T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-01-06@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270107T133000Z
 DTEND:20270107T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-01-07@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -95,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270108T133000Z
 DTEND:20270108T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-01-08@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -114,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270113T133000Z
 DTEND:20270113T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-01-13@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -132,7 +132,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270114T133000Z
 DTEND:20270114T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-01-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -152,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270114T133000Z
 DTEND:20270114T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-01-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -170,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270115T133000Z
 DTEND:20270115T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-01-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -189,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270121T133000Z
 DTEND:20270121T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-01-21@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -209,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Advance Estimate)
 DTSTART:20270128T133000Z
 DTEND:20270128T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-01-28@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-high
 DESCRIPTION:First (advance) estimate of quarterly GDP from the BEA. The ad
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270128T133000Z
 DTEND:20270128T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-01-28@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -247,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270128T133000Z
 DTEND:20270128T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-01-28@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -264,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270201T150000Z
 DTEND:20270201T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-02-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -284,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270203T150000Z
 DTEND:20270203T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-02-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -305,7 +305,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270204T133000Z
 DTEND:20270204T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-02-04@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -325,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270205T133000Z
 DTEND:20270205T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-02-05@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -344,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270211T133000Z
 DTEND:20270211T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-02-11@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -362,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270211T133000Z
 DTEND:20270211T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-02-11@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270212T133000Z
 DTEND:20270212T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-02-12@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -400,7 +400,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270217T133000Z
 DTEND:20270217T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-02-17@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -419,7 +419,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270218T133000Z
 DTEND:20270218T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-02-18@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -439,7 +439,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Second Estimate)
 DTSTART:20270225T133000Z
 DTEND:20270225T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-02-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-medium
 DESCRIPTION:Second estimate of quarterly GDP\, incorporating more complete
@@ -457,7 +457,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270225T133000Z
 DTEND:20270225T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-02-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -477,7 +477,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270225T133000Z
 DTEND:20270225T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-02-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -494,7 +494,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270301T150000Z
 DTEND:20270301T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-03-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -514,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270303T150000Z
 DTEND:20270303T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-03-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -535,7 +535,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270304T133000Z
 DTEND:20270304T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-03-04@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -555,7 +555,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270305T133000Z
 DTEND:20270305T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-03-05@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -574,7 +574,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270310T133000Z
 DTEND:20270310T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-03-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -592,7 +592,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270311T133000Z
 DTEND:20270311T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-03-11@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -612,7 +612,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270312T133000Z
 DTEND:20270312T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-03-12@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -630,7 +630,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270316T123000Z
 DTEND:20270316T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-03-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -649,7 +649,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270318T123000Z
 DTEND:20270318T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-03-18@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -669,7 +669,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270325T123000Z
 DTEND:20270325T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-03-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -689,7 +689,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Third Estimate)
 DTSTART:20270331T123000Z
 DTEND:20270331T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-03-31@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-low
 DESCRIPTION:Third estimate of quarterly GDP. The quarter is three months s
@@ -706,7 +706,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270331T123000Z
 DTEND:20270331T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-03-31@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -723,7 +723,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270401T123000Z
 DTEND:20270401T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-04-01@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -743,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270401T140000Z
 DTEND:20270401T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-04-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -763,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270402T123000Z
 DTEND:20270402T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-04-02@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -782,7 +782,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270405T140000Z
 DTEND:20270405T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-04-05@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -803,7 +803,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270408T123000Z
 DTEND:20270408T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-04-08@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -823,7 +823,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270413T123000Z
 DTEND:20270413T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-04-13@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -841,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270414T123000Z
 DTEND:20270414T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-04-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -859,7 +859,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270415T123000Z
 DTEND:20270415T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-04-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -879,7 +879,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270416T123000Z
 DTEND:20270416T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-04-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -898,7 +898,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270422T123000Z
 DTEND:20270422T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-04-22@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -918,7 +918,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Advance Estimate)
 DTSTART:20270429T123000Z
 DTEND:20270429T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-04-29@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-high
 DESCRIPTION:First (advance) estimate of quarterly GDP from the BEA. The ad
@@ -936,7 +936,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270429T123000Z
 DTEND:20270429T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-04-29@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -956,7 +956,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270429T123000Z
 DTEND:20270429T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-04-29@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -973,7 +973,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270503T140000Z
 DTEND:20270503T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-05-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -993,7 +993,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270505T140000Z
 DTEND:20270505T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-05-05@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -1014,7 +1014,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270506T123000Z
 DTEND:20270506T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-05-06@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1034,7 +1034,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270507T123000Z
 DTEND:20270507T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-05-07@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -1053,7 +1053,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270512T123000Z
 DTEND:20270512T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-05-12@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -1071,7 +1071,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270513T123000Z
 DTEND:20270513T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-05-13@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1091,7 +1091,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270513T123000Z
 DTEND:20270513T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-05-13@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -1109,7 +1109,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270514T123000Z
 DTEND:20270514T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-05-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -1128,7 +1128,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270520T123000Z
 DTEND:20270520T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-05-20@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1148,7 +1148,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Second Estimate)
 DTSTART:20270527T123000Z
 DTEND:20270527T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-05-27@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-medium
 DESCRIPTION:Second estimate of quarterly GDP\, incorporating more complete
@@ -1166,7 +1166,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270527T123000Z
 DTEND:20270527T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-05-27@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1186,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270527T123000Z
 DTEND:20270527T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-05-27@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -1203,7 +1203,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270601T140000Z
 DTEND:20270601T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-06-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -1223,7 +1223,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270603T123000Z
 DTEND:20270603T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-06-03@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1243,7 +1243,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270603T140000Z
 DTEND:20270603T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-06-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -1264,7 +1264,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270604T123000Z
 DTEND:20270604T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-06-04@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -1283,7 +1283,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270610T123000Z
 DTEND:20270610T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-06-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -1301,7 +1301,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270610T123000Z
 DTEND:20270610T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-06-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1321,7 +1321,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270611T123000Z
 DTEND:20270611T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-06-11@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -1339,7 +1339,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270616T123000Z
 DTEND:20270616T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-06-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -1358,7 +1358,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270617T123000Z
 DTEND:20270617T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-06-17@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1378,7 +1378,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270624T123000Z
 DTEND:20270624T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-06-24@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1398,7 +1398,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Third Estimate)
 DTSTART:20270625T123000Z
 DTEND:20270625T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-06-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-low
 DESCRIPTION:Third estimate of quarterly GDP. The quarter is three months s
@@ -1415,7 +1415,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270625T123000Z
 DTEND:20270625T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-06-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -1432,7 +1432,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270701T123000Z
 DTEND:20270701T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-07-01@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1452,7 +1452,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270701T140000Z
 DTEND:20270701T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-07-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -1472,7 +1472,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270702T123000Z
 DTEND:20270702T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-07-02@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -1491,7 +1491,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270706T140000Z
 DTEND:20270706T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-07-06@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -1512,7 +1512,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270708T123000Z
 DTEND:20270708T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-07-08@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1532,7 +1532,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270714T123000Z
 DTEND:20270714T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-07-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -1550,7 +1550,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270715T123000Z
 DTEND:20270715T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-07-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1570,7 +1570,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270715T123000Z
 DTEND:20270715T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-07-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -1588,7 +1588,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270716T123000Z
 DTEND:20270716T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-07-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -1607,7 +1607,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270722T123000Z
 DTEND:20270722T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-07-22@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1627,7 +1627,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Advance Estimate)
 DTSTART:20270729T123000Z
 DTEND:20270729T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-07-29@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-high
 DESCRIPTION:First (advance) estimate of quarterly GDP from the BEA. The ad
@@ -1645,7 +1645,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270729T123000Z
 DTEND:20270729T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-07-29@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1665,7 +1665,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270729T123000Z
 DTEND:20270729T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-07-29@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -1682,7 +1682,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270802T140000Z
 DTEND:20270802T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-08-02@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -1702,7 +1702,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270804T140000Z
 DTEND:20270804T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-08-04@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -1723,7 +1723,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270805T123000Z
 DTEND:20270805T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-08-05@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1743,7 +1743,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270806T123000Z
 DTEND:20270806T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-08-06@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -1762,7 +1762,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270810T123000Z
 DTEND:20270810T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-08-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -1780,7 +1780,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270811T123000Z
 DTEND:20270811T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-08-11@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -1798,7 +1798,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270812T123000Z
 DTEND:20270812T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-08-12@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1818,7 +1818,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270816T123000Z
 DTEND:20270816T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-08-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -1837,7 +1837,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270819T123000Z
 DTEND:20270819T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-08-19@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1857,7 +1857,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Second Estimate)
 DTSTART:20270825T123000Z
 DTEND:20270825T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-08-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-medium
 DESCRIPTION:Second estimate of quarterly GDP\, incorporating more complete
@@ -1875,7 +1875,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270825T123000Z
 DTEND:20270825T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-08-25@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -1892,7 +1892,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270826T123000Z
 DTEND:20270826T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-08-26@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1912,7 +1912,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20270901T140000Z
 DTEND:20270901T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-09-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -1932,7 +1932,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270902T123000Z
 DTEND:20270902T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-09-02@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -1952,7 +1952,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20270903T123000Z
 DTEND:20270903T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-09-03@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -1971,7 +1971,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20270903T140000Z
 DTEND:20270903T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-09-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -1992,7 +1992,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270909T123000Z
 DTEND:20270909T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-09-09@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2012,7 +2012,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20270910T123000Z
 DTEND:20270910T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-09-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -2030,7 +2030,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20270914T123000Z
 DTEND:20270914T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-09-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -2048,7 +2048,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270916T123000Z
 DTEND:20270916T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-09-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2068,7 +2068,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20270916T123000Z
 DTEND:20270916T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-09-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -2087,7 +2087,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270923T123000Z
 DTEND:20270923T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-09-23@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2107,7 +2107,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Third Estimate)
 DTSTART:20270930T123000Z
 DTEND:20270930T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-09-30@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-low
 DESCRIPTION:Third estimate of quarterly GDP. The quarter is three months s
@@ -2124,7 +2124,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20270930T123000Z
 DTEND:20270930T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-09-30@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2144,7 +2144,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20270930T123000Z
 DTEND:20270930T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-09-30@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -2161,7 +2161,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20271001T140000Z
 DTEND:20271001T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-10-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -2181,7 +2181,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20271005T140000Z
 DTEND:20271005T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-10-05@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -2202,7 +2202,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271007T123000Z
 DTEND:20271007T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-10-07@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2222,7 +2222,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20271008T123000Z
 DTEND:20271008T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-10-08@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -2241,7 +2241,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20271014T123000Z
 DTEND:20271014T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-10-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -2259,7 +2259,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271014T123000Z
 DTEND:20271014T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-10-14@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2279,7 +2279,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20271015T123000Z
 DTEND:20271015T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-10-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -2297,7 +2297,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20271015T123000Z
 DTEND:20271015T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-10-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -2316,7 +2316,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271021T123000Z
 DTEND:20271021T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-10-21@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2336,7 +2336,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Advance Estimate)
 DTSTART:20271028T123000Z
 DTEND:20271028T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-10-28@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-high
 DESCRIPTION:First (advance) estimate of quarterly GDP from the BEA. The ad
@@ -2354,7 +2354,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271028T123000Z
 DTEND:20271028T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-10-28@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2374,7 +2374,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20271028T123000Z
 DTEND:20271028T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-10-28@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -2391,7 +2391,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20271101T140000Z
 DTEND:20271101T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-11-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -2411,7 +2411,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20271103T140000Z
 DTEND:20271103T143000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-11-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -2432,7 +2432,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271104T123000Z
 DTEND:20271104T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-11-04@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2452,7 +2452,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20271105T123000Z
 DTEND:20271105T130000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-11-05@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -2471,7 +2471,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20271110T133000Z
 DTEND:20271110T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-11-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -2489,7 +2489,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271110T133000Z
 DTEND:20271110T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-11-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2509,7 +2509,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20271112T133000Z
 DTEND:20271112T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-11-12@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -2527,7 +2527,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20271116T133000Z
 DTEND:20271116T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-11-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -2546,7 +2546,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271118T133000Z
 DTEND:20271118T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-11-18@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2566,7 +2566,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Second Estimate)
 DTSTART:20271124T133000Z
 DTEND:20271124T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-11-24@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-medium
 DESCRIPTION:Second estimate of quarterly GDP\, incorporating more complete
@@ -2584,7 +2584,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271124T133000Z
 DTEND:20271124T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-11-24@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2604,7 +2604,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20271124T133000Z
 DTEND:20271124T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-11-24@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -2621,7 +2621,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20271201T150000Z
 DTEND:20271201T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2027-12-01@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -2641,7 +2641,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271202T133000Z
 DTEND:20271202T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-12-02@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2661,7 +2661,7 @@ BEGIN:VEVENT
 SUMMARY:Employment Situation (Nonfarm Payrolls)
 DTSTART:20271203T133000Z
 DTEND:20271203T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-employment-situation-2027-12-03@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_employment_situation,impact-high
 DESCRIPTION:Monthly jobs report from the BLS: nonfarm payrolls\, unemploym
@@ -2680,7 +2680,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20271203T150000Z
 DTEND:20271203T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2027-12-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -2701,7 +2701,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271209T133000Z
 DTEND:20271209T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-12-09@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2721,7 +2721,7 @@ BEGIN:VEVENT
 SUMMARY:Consumer Price Index (CPI)
 DTSTART:20271210T133000Z
 DTEND:20271210T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-cpi-2027-12-10@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_cpi,impact-high
 DESCRIPTION:Headline and core consumer inflation from the BLS. The core mo
@@ -2739,7 +2739,7 @@ BEGIN:VEVENT
 SUMMARY:Producer Price Index (PPI)
 DTSTART:20271215T133000Z
 DTEND:20271215T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-ppi-2027-12-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_ppi,impact-medium
 DESCRIPTION:Wholesale/producer inflation from the BLS. Watched as a lead-i
@@ -2757,7 +2757,7 @@ BEGIN:VEVENT
 SUMMARY:Retail Sales (Advance)
 DTSTART:20271215T133000Z
 DTEND:20271215T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-retail-sales-2027-12-15@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_retail_sales,impact-high
 DESCRIPTION:Census Bureau advance estimate of monthly retail and food serv
@@ -2776,7 +2776,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271216T133000Z
 DTEND:20271216T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-12-16@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2796,7 +2796,7 @@ BEGIN:VEVENT
 SUMMARY:GDP (Third Estimate)
 DTSTART:20271222T133000Z
 DTEND:20271222T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-gdp-2027-12-22@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_gdp,impact-low
 DESCRIPTION:Third estimate of quarterly GDP. The quarter is three months s
@@ -2813,7 +2813,7 @@ BEGIN:VEVENT
 SUMMARY:Personal Income & Outlays (PCE)
 DTSTART:20271222T133000Z
 DTEND:20271222T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-pce-2027-12-22@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_pce,impact-high
 DESCRIPTION:BEA report containing core PCE\, the Fed's preferred inflation
@@ -2830,7 +2830,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271223T133000Z
 DTEND:20271223T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-12-23@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2850,7 +2850,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20271230T133000Z
 DTEND:20271230T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2027-12-30@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2870,7 +2870,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI (estimated)
 DTSTART:20280103T150000Z
 DTEND:20280103T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-manufacturing-pmi-2028-01-03@compasseconomiccalendar.github.io
 CATEGORIES:ism_manufacturing_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for manufacturing\, normally releas
@@ -2890,7 +2890,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI (estimated)
 DTSTART:20280105T150000Z
 DTEND:20280105T153000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:ism-services-pmi-2028-01-05@compasseconomiccalendar.github.io
 CATEGORIES:ism_services_pmi,impact-high
 DESCRIPTION:Purchasing managers' index for services\, normally released on
@@ -2911,7 +2911,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20280106T133000Z
 DTEND:20280106T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2028-01-06@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2930,7 +2930,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20280113T133000Z
 DTEND:20280113T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2028-01-13@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2949,7 +2949,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20280120T133000Z
 DTEND:20280120T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2028-01-20@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
@@ -2968,7 +2968,7 @@ BEGIN:VEVENT
 SUMMARY:Initial Jobless Claims
 DTSTART:20280127T133000Z
 DTEND:20280127T140000Z
-DTSTAMP:20261229T172355Z
+DTSTAMP:20261230T170816Z
 UID:fred-jobless-claims-2028-01-27@compasseconomiccalendar.github.io
 CATEGORIES:macro_release_jobless_claims,impact-medium
 DESCRIPTION:Weekly initial and continuing unemployment claims\, released e
