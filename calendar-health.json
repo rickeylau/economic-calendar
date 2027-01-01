@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-16T04:31:12+00:00",
+  "checked_at_utc": "2027-01-01T17:41:21+00:00",
   "calendar_url": "https://raw.githubusercontent.com/rickeylau/economic-calendar/main/economic.ics",
-  "sha256": "3e1c3efc9e4e35d83e2302b82c219b02ddbda6d86232f40eb5cf57225a160bbb",
-  "event_count": 33,
-  "unique_uid_count": 33,
-  "events_today_or_later": 32,
-  "first_event_date": "2026-12-15",
-  "last_event_date": "2028-01-05",
+  "sha256": "558ba403a35d169fd9e19b51d94df510617a2f03111bd2fd9a2b7db3d32c53bf",
+  "event_count": 155,
+  "unique_uid_count": 155,
+  "events_today_or_later": 154,
+  "first_event_date": "2026-12-31",
+  "last_event_date": "2028-01-27",
   "status": "ok",
   "warnings": []
 }
